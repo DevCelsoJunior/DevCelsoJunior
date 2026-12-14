@@ -1,16 +1,32 @@
-## Hi there 👋
+# Celso Junior
 
-<!--
-**DevCelsoJunior/DevCelsoJunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Back-end Developer | Python & Django**
 
-Here are some ideas to get you started:
+Desenvolvedor Back-end em formação, com foco no desenvolvimento de aplicações, APIs REST e bancos de dados relacionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## Atualmente estudando
+
+- Python e programação orientada a objetos
+- Django e Django REST Framework
+- SQL e modelagem de bancos de dados
+- Git e versionamento de código
+- Desenvolvimento de APIs REST
+
+## Projetos
+
+- Sistema de gestão de estoque — Planejado
+- Sistema de controle financeiro — Planejado
+- Sistema de manutenção industrial — Planejado
+- ZupCar Mobilidade — Projeto próprio
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/celso-junior-481555286/)
